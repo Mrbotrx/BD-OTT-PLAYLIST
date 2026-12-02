@@ -329,6 +329,13 @@
     "url": "https://feeds.intoday.in/hltapps/api/master.m3u8"
   },
   {
+    "id": "019de785-3b5b-7c37-a953-8eed8e882836",
+    "name": "Sadhna Prime News",
+    "logo": "",
+    "group": "Uncategorized",
+    "url": "https://tvsen3.aynaott.com/P2hjvFHV/index.m3u8"
+  },
+  {
     "id": "019de785-3bfa-71a7-92c2-a1cad28b99e5",
     "name": "Accu Weather",
     "logo": "",
@@ -362,13 +369,6 @@
     "logo": "",
     "group": "Uncategorized",
     "url": "https://tvsen6.aynaott.com/mtv/index.m3u8"
-  },
-  {
-    "id": "019de785-3ba0-791c-8c0e-49ddadbe2415",
-    "name": "Fox 5",
-    "logo": "",
-    "group": "Uncategorized",
-    "url": "https://tvsen6.aynaott.com/fox5/index.m3u8"
   },
   {
     "id": "019de785-3ba2-744b-8df9-2fbba4e15303",
@@ -518,6 +518,13 @@
     "url": "https://tvsen3.aynaott.com/wpa56Uk3/index.m3u8"
   },
   {
+    "id": "019de785-3a55-70ed-9fa1-e0459e2294dc",
+    "name": "Goldmines",
+    "logo": "",
+    "group": "Uncategorized",
+    "url": "https://tvsen3.aynaott.com/VamXuQH8/index.m3u8"
+  },
+  {
     "id": "019de785-39fd-7973-b24f-0a07344fa15f",
     "name": "Bahrain Sports 1",
     "logo": "",
@@ -525,11 +532,11 @@
     "url": "https://5c7b683162943.streamlock.net/live/ngrp:sportsone_all/playlist.m3u8"
   },
   {
-    "id": "019de785-399b-79d8-9d87-854339381669",
-    "name": "Khushboo",
+    "id": "019de785-3c17-7ee9-9f97-7bc4e8bd84e7",
+    "name": "MADANI TV",
     "logo": "",
     "group": "Uncategorized",
-    "url": "https://tvsen6.aynaott.com/mzwbzfZ4/index.m3u8"
+    "url": "https://tvsen3.aynaott.com/z24qLsqV/index.m3u8"
   },
   {
     "id": "019de785-39de-7743-b801-2f7bd6007fe5",
@@ -537,13 +544,6 @@
     "logo": "",
     "group": "Uncategorized",
     "url": "https://streams2.sofast.tv/sofastplayout/WiseM3U8_1/master.m3u8"
-  },
-  {
-    "id": "019de785-3c17-7ee9-9f97-7bc4e8bd84e7",
-    "name": "MADANI TV",
-    "logo": "",
-    "group": "Uncategorized",
-    "url": "https://tvsen3.aynaott.com/z24qLsqV/index.m3u8"
   },
   {
     "id": "019dd930-8ca8-7108-a445-824ff552eb09",
@@ -602,8 +602,8 @@
     "url": "https://dfhsahpa45kk2.cloudfront.net/scheduler/scheduleMaster/476.m3u8"
   },
   {
-    "id": "019dd930-8d19-70e9-8285-c9c7d6b66643",
-    "name": "Featured Live Tvs",
+    "id": "019de785-3c08-74f1-942b-3613fd2d61cf",
+    "name": "Iqra Bangla",
     "logo": "",
     "group": "Uncategorized",
     "url": "https://tvsen3.aynaott.com/EuEy5mBW/index.m3u8"
@@ -672,13 +672,6 @@
     "url": "https://tvsen6.aynaott.com/CiPT1VTG8bVekeAZiibd/index.m3u8"
   },
   {
-    "id": "019de785-3a41-744d-9181-46d6365a8432",
-    "name": "Bharat Samachar",
-    "logo": "",
-    "group": "Uncategorized",
-    "url": "https://tvsen3.aynaott.com/m94BZDYb/index.m3u8"
-  },
-  {
     "id": "019de785-3c27-75af-aecc-b972908c76b3",
     "name": "Adventure Earth",
     "logo": "",
@@ -728,11 +721,25 @@
     "url": "https://tvsen6.aynaott.com/sMqhLN6n/index.m3u8"
   },
   {
+    "id": "019de785-393b-7285-8d1f-87bdfc695eb2",
+    "name": "Sangeet Bangla",
+    "logo": "",
+    "group": "Uncategorized",
+    "url": "https://tvsen6.aynaott.com/hT5jHczt/index.m3u8"
+  },
+  {
     "id": "019de785-3be0-7c5b-ad73-e7b18ab18245",
     "name": "Travel Channel",
     "logo": "",
     "group": "Uncategorized",
     "url": "https://tvsen3.aynaott.com/sFwCR6Fu/index.m3u8"
+  },
+  {
+    "id": "019de785-399b-79d8-9d87-854339381669",
+    "name": "Khushboo",
+    "logo": "",
+    "group": "Uncategorized",
+    "url": "https://tvsen6.aynaott.com/mzwbzfZ4/index.m3u8"
   },
   {
     "id": "019de785-399f-7d6a-9f41-dc7f834b3300",
