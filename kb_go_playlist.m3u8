@@ -4,8 +4,8 @@
 # PANEL : https://kbtvpro.totalh.net/
 # GITHUB : https://github.com/Mrbotrx
 # TELEGRAM : https://t.me/KBCYBERTEAM
-# CHANNELS : 14 WORKING CHANNELS
-# TIME : 2026-12-02 21:28:53 BDT
+# CHANNELS : 13 WORKING CHANNELS
+# TIME : 2026-12-03 23:53:12 BDT
 # STATUS : LIVE / UPDATED
 
 #EXTINF:-1 tvg-id="" tvg-name="IPTV LINKS" tvg-logo="https://raw.githubusercontent.com/Mrbotrx/Mrbotrx/refs/heads/main/IPTV_LINKS_LOGO.jpg" group-title="INFO",IPTV LINKS
@@ -43,9 +43,6 @@ https://j6nfugukcl.gpcdn.net/tile_1/master.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-name="Zee Cinema HD" tvg-logo="https://tstatic.akash-go.com/cms-ui/images/custom-content/1796208393623.png" group-title="Movies",Zee Cinema HD
 https://j6nfugukcl.gpcdn.net/tile_5/master.m3u8
-
-#EXTINF:-1 tvg-id="" tvg-name="Al Jazeera" tvg-logo="https://tstatic.akash-go.com/cms-ui/images/custom-content/1735547266862.png" group-title="News",Al Jazeera
-https://j6nfugukcl.gpcdn.net/tile_7/master.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-name="Ekattor HD" tvg-logo="https://tstatic.akash-go.com/cms-ui/images/custom-content/1735558503640.png" group-title="News",Ekattor HD
 https://nkafmbewiff.gpcdn.net/tile_1/master.m3u8
