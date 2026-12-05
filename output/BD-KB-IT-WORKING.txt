@@ -13,7 +13,6 @@ https://tvsen6.aynaott.com/cdgr3tw6WoG7JyRnLbi0/index.m3u8
 https://tvsen6.aynaott.com/YrVDF8gujkdh/index.m3u8
 https://tvsen6.aynaott.com/pF66Tkz0qFwP2aMMqHyt/index.m3u8
 https://tvsen6.aynaott.com/da6WMXAk/index.m3u8
-https://warm-caverns-48629-92fab798385f.herokuapp.com/https://d36r8jifhgsk5j.cloudfront.net/Willow_TV540p.m3u8
 https://tvsen5.aynaott.com/asdfadsf/index.m3u8
 https://tvsen5.aynaott.com/TnMn5kZz8/index.m3u8
 https://tvsen5.aynaott.com/kP9vX2mZ7qL5wN3t/index.m3u8
@@ -33,6 +32,7 @@ https://tvsen6.aynaott.com/y0q9eFAuquAtvTxRzUHq/index.m3u8
 https://tvsen6.aynaott.com/XMpHaEf0ANBhv8w6NWR7/index.m3u8
 https://tvsen6.aynaott.com/LeUAm4F1iixYns3s3Non/index.m3u8
 https://tvsen6.aynaott.com/TjGR1GcxKetHNVcMVxbq/index.m3u8
+https://tvsen6.aynaott.com/hT5jHczt/index.m3u8
 https://tvsen1.aynaott.com/shn6jGTk/index.m3u8
 https://tvsen6.aynaott.com/Qq3s5WR2/index.m3u8
 https://tvsen6.aynaott.com/cnn/index.m3u8
@@ -45,12 +45,12 @@ https://tvsen6.aynaott.com/foxnews/index.m3u8
 https://tvsen5.aynaott.com/skynews/index.m3u8
 https://mediaserver.abnvideos.com/streams/abnurdu.m3u8
 https://feeds.intoday.in/hltapps/api/master.m3u8
-https://tvsen3.aynaott.com/P2hjvFHV/index.m3u8
 https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg00684-accuweather-accuweather-plex/playlist.m3u8
 https://247wlive.foxweather.com/stream/index.m3u8
 https://distro001-gb-hls1-prd.delivery.skycdp.com/easel_cdn/ngrp:weather_loop.stream_all/playlist.m3u8
 https://jukin-weatherspy-2-in.samsung.wurl.tv/playlist.m3u8
 https://tvsen6.aynaott.com/mtv/index.m3u8
+https://tvsen6.aynaott.com/fox5/index.m3u8
 https://tvsen6.aynaott.com/foxbusiness/index.m3u8
 https://tvsen3.aynaott.com/34fJSjZP/index.m3u8
 https://tvsen3.aynaott.com/dbbcY6NG/index.m3u8
@@ -65,8 +65,8 @@ https://tvsen3.aynaott.com/7mm4pwCy/index.m3u8
 https://tvsen6.aynaott.com/talkSPORT/index.m3u8
 https://tvsen6.aynaott.com/55xNrLdf/index.m3u8
 https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/ntvuk00332211.stream/playlist.m3u8
-https://byphdgllyk.gpcdn.net/hls/deeptotv/index.m3u8
 https://tvsen3.aynaott.com/u3NjUrny/index.m3u8
+https://byphdgllyk.gpcdn.net/hls/deeptotv/index.m3u8
 https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/7ff57cc9046b4c188b51a0d506f36e7f/index_3.m3u8
 https://tvsen3.aynaott.com/5CGfPvGp/index.m3u8
 https://vods2.aynaott.com/gseriesDrama/index.m3u8
@@ -79,7 +79,6 @@ https://tvsen6.aynaott.com/mzwbzfZ4/index.m3u8
 https://streams2.sofast.tv/sofastplayout/WiseM3U8_1/master.m3u8
 https://tvsen3.aynaott.com/z24qLsqV/index.m3u8
 https://g4wlkwx8l23a-hls-live.5centscdn.com/HUM/271ddf829afeece44d8732757fba1a66.sdp/playlist_dvr.m3u8
-https://tvsen6.aynaott.com/channel52/index.m3u8
 https://tvsen6.aynaott.com/amc/index.m3u8
 https://tvsen6.aynaott.com/MarqueeSportsNetwork/index.m3u8
 https://tvsen3.aynaott.com/uYpFg3RV/index.m3u8
@@ -97,6 +96,7 @@ https://moonbug-rokuus.amagi.tv/playlist.m3u8
 https://3abn.bozztv.com/3abn2/Kids_live/smil:Kids_live.smil/playlist.m3u8
 https://tvsen6.aynaott.com/TVCArabicKids/index.m3u8
 https://tvsen6.aynaott.com/CiPT1VTG8bVekeAZiibd/index.m3u8
+https://tvsen3.aynaott.com/P2hjvFHV/index.m3u8
 https://autentic-adventure-earth-1-eu.rakuten.wurl.tv/playlist.m3u8
 https://a-cdn.klowdtv.com/live1/oan_720p/playlist.m3u8
 https://27c980761ff9437d929e64647afe183a.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/RakutenTV-eu_TravelXP/playlist.m3u8
