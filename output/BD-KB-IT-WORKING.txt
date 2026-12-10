@@ -17,6 +17,7 @@ https://tvsen5.aynaott.com/asdfadsf/index.m3u8
 https://tvsen5.aynaott.com/Tndtrtnudrnurtmu/index.m3u8
 https://tvsen5.aynaott.com/kP9vX2mZ7qL5wN3t/index.m3u8
 https://tvsen6.aynaott.com/nflftrjxjkfykjk/index.m3u8
+https://tvsen6.aynaott.com/M2W2UR49dmeKbZnmdRzN/index.m3u8
 https://tvsen6.aynaott.com/golfchannelxdfthsryh/index.m3u8
 https://tvsen6.aynaott.com/Wef2Vaevlignobggyul/index.m3u8
 https://tvsen6.aynaott.com/ryFkXfhmcgjfhfhfnf/index.m3u8
@@ -46,6 +47,8 @@ https://tvsen6.aynaott.com/4Xcqdofghuighhufge/index.m3u8
 https://mediaserver.abnvideos.com/streams/abnurdu.m3u8
 https://feeds.intoday.in/hltapps/api/master.m3u8
 https://tvsen6.aynaott.com/faGd3tuq/index.m3u8
+https://tvsen3.aynaott.com/m94BZDYb/index.m3u8
+https://tvsen6.aynaott.com/TaVfw58T/index.m3u8
 https://tvsen3.aynaott.com/P2hjvFHV/index.m3u8
 https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg00684-accuweather-accuweather-plex/playlist.m3u8
 https://247wlive.foxweather.com/stream/index.m3u8
@@ -59,11 +62,11 @@ https://tvsen3.aynaott.com/jTqkTE8W/index.m3u8
 https://d7x8z4yuq42qn.cloudfront.net/index_7.m3u8
 https://live-bangla.akamaized.net/liveabr/playlist.m3u8
 https://4397879b.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWRlX0ZJRkFQbHVzR2VybWFuX0hMUw/playlist.m3u8
-https://tvsen6.aynaott.com/hT5jHczt/index.m3u8
 https://5dd3981940faa.streamlock.net:443/thikanatv/thikanatv/playlist.m3u8
 https://tvsen3.aynaott.com/Zht5VqBb/index.m3u8
 https://vods2.aynaott.com/hindimovies/index.m3u8
 https://tvsen3.aynaott.com/7mm4pwCy/index.m3u8
+https://tvsen6.aynaott.com/talkSPORT/index.m3u8
 https://tvsen6.aynaott.com/55xNrLdf/index.m3u8
 https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/ntvuk00332211.stream/playlist.m3u8
 https://tvsen3.aynaott.com/u3NjUrny/index.m3u8
@@ -76,8 +79,8 @@ https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/ee
 https://tvsen3.aynaott.com/wpa56Uk3/index.m3u8
 https://tvsen3.aynaott.com/VamXuQH8/index.m3u8
 https://5c7b683162943.streamlock.net/live/ngrp:sportsone_all/playlist.m3u8
-https://streams2.sofast.tv/sofastplayout/WiseM3U8_1/master.m3u8
 https://tvsen6.aynaott.com/beinsportssftjsfhh/index.m3u8
+https://streams2.sofast.tv/sofastplayout/WiseM3U8_1/master.m3u8
 https://tvsen3.aynaott.com/z24qLsqV/index.m3u8
 https://g4wlkwx8l23a-hls-live.5centscdn.com/HUM/271ddf829afeece44d8732757fba1a66.sdp/playlist_dvr.m3u8
 https://tvsen6.aynaott.com/sdgavberybaeby/index.m3u8
@@ -107,4 +110,4 @@ https://tvsen6.aynaott.com/sMqhLN6n/index.m3u8
 https://tvsen3.aynaott.com/sFwCR6Fu/index.m3u8
 https://server.thelegitpro.in/rongeentv/rongeentv/tracks-v1a1/mono.m3u8
 https://dyjmyiv3bp2ez.cloudfront.net/pub-iotv9banaen8yq/liveabr/playlist.m3u8
-https://tvsen6.aynaott.com/M2W2UR49dmeKbZnmdRzN/index.m3u8
+https://tvsen6.aynaott.com/3Cb2WLFz/index.m3u8
