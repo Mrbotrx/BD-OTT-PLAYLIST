@@ -98,13 +98,6 @@
     "url": "https://tvsen6.aynaott.com/da6WMXAksrtyhsysry/index.m3u8"
   },
   {
-    "id": "019de785-3a0f-7a8d-aa40-1bc1d60c9817",
-    "name": "TNT Sport 1",
-    "logo": "",
-    "group": "Uncategorized",
-    "url": "https://tvsen5.aynaott.com/asdfadsf/index.m3u8"
-  },
-  {
     "id": "019de785-3962-77a1-8f50-c541bb5a02c7",
     "name": "T Sports HD",
     "logo": "",
@@ -273,25 +266,11 @@
     "url": "https://tvsen6.aynaott.com/bloombergtv/index.m3u8"
   },
   {
-    "id": "019de785-3b8a-7550-9145-b7491e246d50",
-    "name": "ABC News",
-    "logo": "",
-    "group": "Uncategorized",
-    "url": "https://tvsen6.aynaott.com/ABCxzdsdNews/index.m3u8"
-  },
-  {
     "id": "019de785-3b8c-7795-b739-15e0a02e5237",
     "name": "CNBC TV",
     "logo": "",
     "group": "Uncategorized",
     "url": "https://tvsen6.aynaott.com/xdhsjujhxdjujzsrtu/index.m3u8"
-  },
-  {
-    "id": "019de785-3b84-75ce-b64d-bd376de18c49",
-    "name": "CP 24",
-    "logo": "",
-    "group": "Uncategorized",
-    "url": "https://tvsen6.aynaott.com/cp24zsdertdjuzsderjzj/index.m3u8"
   },
   {
     "id": "019de785-3b94-797d-aeee-9faee1bc9b40",
@@ -329,34 +308,6 @@
     "url": "https://feeds.intoday.in/hltapps/api/master.m3u8"
   },
   {
-    "id": "019de785-3a3c-71e5-8c69-161f0f895a02",
-    "name": "Republic TV Bharat",
-    "logo": "",
-    "group": "Uncategorized",
-    "url": "https://tvsen6.aynaott.com/faGd3tuq/index.m3u8"
-  },
-  {
-    "id": "019de785-3a41-744d-9181-46d6365a8432",
-    "name": "Bharat Samachar",
-    "logo": "",
-    "group": "Uncategorized",
-    "url": "https://tvsen3.aynaott.com/m94BZDYb/index.m3u8"
-  },
-  {
-    "id": "019de785-3b59-7a32-a356-afc80c069215",
-    "name": "News 1 India",
-    "logo": "",
-    "group": "Uncategorized",
-    "url": "https://tvsen6.aynaott.com/TaVfw58T/index.m3u8"
-  },
-  {
-    "id": "019de785-3b5b-7c37-a953-8eed8e882836",
-    "name": "Sadhna Prime News",
-    "logo": "",
-    "group": "Uncategorized",
-    "url": "https://tvsen3.aynaott.com/P2hjvFHV/index.m3u8"
-  },
-  {
     "id": "019de785-3bfa-71a7-92c2-a1cad28b99e5",
     "name": "Accu Weather",
     "logo": "",
@@ -378,25 +329,11 @@
     "url": "https://jukin-weatherspy-2-in.samsung.wurl.tv/playlist.m3u8"
   },
   {
-    "id": "019de785-3b9c-7741-ad38-6473e3f02b5d",
-    "name": "MTV",
-    "logo": "",
-    "group": "Uncategorized",
-    "url": "https://tvsen6.aynaott.com/mtv/index.m3u8"
-  },
-  {
     "id": "019de785-3ba0-791c-8c0e-49ddadbe2415",
     "name": "Fox 5",
     "logo": "",
     "group": "Uncategorized",
     "url": "https://tvsen6.aynaott.com/fox5/index.m3u8"
-  },
-  {
-    "id": "019de785-3ba2-744b-8df9-2fbba4e15303",
-    "name": "Fox business",
-    "logo": "",
-    "group": "Uncategorized",
-    "url": "https://tvsen6.aynaott.com/foxbusinesszdhhdhd/index.m3u8"
   },
   {
     "id": "019de785-3bc3-7f1b-9825-7f2e4bd0ad29",
@@ -411,13 +348,6 @@
     "logo": "",
     "group": "Uncategorized",
     "url": "https://tvsen3.aynaott.com/dbbcY6NG/index.m3u8"
-  },
-  {
-    "id": "019de785-3bc7-7ba1-b72d-13662809fa0b",
-    "name": "FX TV",
-    "logo": "",
-    "group": "Uncategorized",
-    "url": "https://tvsen3.aynaott.com/jTqkTE8W/index.m3u8"
   },
   {
     "id": "019de785-3baa-7783-bf80-236068ce4990",
@@ -539,6 +469,13 @@
     "url": "https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/eea68b79-bfe2-451e-a227-d637a5b9548a/manifest.m3u8"
   },
   {
+    "id": "019de785-3b9c-7741-ad38-6473e3f02b5d",
+    "name": "MTV",
+    "logo": "",
+    "group": "Uncategorized",
+    "url": "https://tvsen6.aynaott.com/mtv/index.m3u8"
+  },
+  {
     "id": "019de785-3bb5-776c-a07f-e00276c4629e",
     "name": "Animal Planet HD",
     "logo": "",
@@ -546,11 +483,11 @@
     "url": "https://tvsen3.aynaott.com/wpa56Uk3/index.m3u8"
   },
   {
-    "id": "019de785-3a55-70ed-9fa1-e0459e2294dc",
-    "name": "Goldmines",
+    "id": "019de785-399b-79d8-9d87-854339381669",
+    "name": "Khushboo",
     "logo": "",
     "group": "Uncategorized",
-    "url": "https://tvsen3.aynaott.com/VamXuQH8/index.m3u8"
+    "url": "https://tvsen6.aynaott.com/mzwbzfZ4/index.m3u8"
   },
   {
     "id": "019de785-39fd-7973-b24f-0a07344fa15f",
@@ -658,13 +595,6 @@
     "url": "https://cdn.mycloudstream.io/hls/live/broadcast/nro19k2h/index.m3u8"
   },
   {
-    "id": "019de785-3a32-7736-87ef-a8588bdc159f",
-    "name": "Kids TV",
-    "logo": "",
-    "group": "Uncategorized",
-    "url": "http://origin5.mediacdn.ru/live/kidstv/index.m3u8"
-  },
-  {
     "id": "019de785-3a1c-7a97-a58d-01d956ebcfe9",
     "name": "Discovery Family",
     "logo": "",
@@ -700,6 +630,13 @@
     "url": "https://tvsen6.aynaott.com/TVCArabicKids/index.m3u8"
   },
   {
+    "id": "019de785-3a49-76c5-baa6-12c71aa6e36e",
+    "name": "9x Jalwa",
+    "logo": "",
+    "group": "Uncategorized",
+    "url": "https://tvsen6.aynaott.com/CiPT1VTG8bVekeAZiibd/index.m3u8"
+  },
+  {
     "id": "019de785-3c27-75af-aecc-b972908c76b3",
     "name": "Adventure Earth",
     "logo": "",
@@ -712,6 +649,13 @@
     "logo": "",
     "group": "Uncategorized",
     "url": "https://a-cdn.klowdtv.com/live1/oan_720p/playlist.m3u8"
+  },
+  {
+    "id": "019de785-3c21-7676-9739-791cdaf8bcfc",
+    "name": "CMAC TV",
+    "logo": "",
+    "group": "Uncategorized",
+    "url": "https://reflect-vod-cmac.cablecast.tv/live-11/live/stream-2/live.m3u8"
   },
   {
     "id": "019de785-3be2-7139-8c0c-8009bd0b8c74",
@@ -775,12 +719,5 @@
     "logo": "",
     "group": "Uncategorized",
     "url": "https://dyjmyiv3bp2ez.cloudfront.net/pub-iotv9banaen8yq/liveabr/playlist.m3u8"
-  },
-  {
-    "id": "019de785-3a38-7452-8cf2-98336ef120ff",
-    "name": "Network 10",
-    "logo": "",
-    "group": "Uncategorized",
-    "url": "https://tvsen6.aynaott.com/3Cb2WLFz/index.m3u8"
   }
 ]
