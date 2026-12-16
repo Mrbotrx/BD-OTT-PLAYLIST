@@ -35,6 +35,13 @@
     "url": "https://tvsen5.aynaott.com/xftyxmxymnmyumytu/index.m3u8"
   },
   {
+    "id": "019de785-395b-7132-9cc9-b3571e766644",
+    "name": "ETV",
+    "logo": "",
+    "group": "Uncategorized",
+    "url": "https://tvsen6.aynaott.com/y4mEVZNAbxfgjfj/index.m3u8"
+  },
+  {
     "id": "019de785-395d-7a37-8097-0780a16dc766",
     "name": "Maasranga TV",
     "logo": "",
@@ -238,11 +245,18 @@
     "url": "https://tvsen6.aynaott.com/TjGR1cgnhxfhxfgnfgnj/index.m3u8"
   },
   {
+    "id": "019de785-393b-7285-8d1f-87bdfc695eb2",
+    "name": "Sangeet Bangla",
+    "logo": "",
+    "group": "Uncategorized",
+    "url": "https://tvsen6.aynaott.com/hT5jHczt/index.m3u8"
+  },
+  {
     "id": "019efa5d-2ed5-7e82-9979-3e47ea154aa7",
     "name": "News",
     "logo": "",
     "group": "Uncategorized",
-    "url": "https://tvsen1.aynaott.com/shn6jGTk/index.m3u8"
+    "url": "https://tvsen7.aynaott.com/BBCNews/index.m3u8"
   },
   {
     "id": "019de785-3b86-739c-ae1e-0e7c43b5b36d",
@@ -329,11 +343,18 @@
     "url": "https://feeds.intoday.in/hltapps/api/master.m3u8"
   },
   {
-    "id": "019de785-3a41-744d-9181-46d6365a8432",
-    "name": "Bharat Samachar",
+    "id": "019de785-3a3c-71e5-8c69-161f0f895a02",
+    "name": "Republic TV Bharat",
     "logo": "",
     "group": "Uncategorized",
-    "url": "https://tvsen3.aynaott.com/m94BZDYb/index.m3u8"
+    "url": "https://tvsen6.aynaott.com/faGd3tuq/index.m3u8"
+  },
+  {
+    "id": "019de785-3b5b-7c37-a953-8eed8e882836",
+    "name": "Sadhna Prime News",
+    "logo": "",
+    "group": "Uncategorized",
+    "url": "https://tvsen3.aynaott.com/P2hjvFHV/index.m3u8"
   },
   {
     "id": "019de785-3bfa-71a7-92c2-a1cad28b99e5",
@@ -378,18 +399,11 @@
     "url": "https://tvsen6.aynaott.com/foxbusinesszdhhdhd/index.m3u8"
   },
   {
-    "id": "019de785-3bc3-7f1b-9825-7f2e4bd0ad29",
-    "name": "CBS TV",
-    "logo": "",
-    "group": "Uncategorized",
-    "url": "https://tvsen3.aynaott.com/34fJSjZP/index.m3u8"
-  },
-  {
     "id": "019de785-3bc5-70aa-b7d9-555b10cb474f",
     "name": "USA TV",
     "logo": "",
     "group": "Uncategorized",
-    "url": "https://tvsen3.aynaott.com/dbbcY6NG/index.m3u8"
+    "url": "https://tvsen7.aynaott.com/USA/index.m3u8"
   },
   {
     "id": "019de785-3bc7-7ba1-b72d-13662809fa0b",
@@ -427,13 +441,6 @@
     "url": "https://5dd3981940faa.streamlock.net:443/thikanatv/thikanatv/playlist.m3u8"
   },
   {
-    "id": "019de785-3bb1-775b-9c32-aad40ee46faf",
-    "name": "Discovery HD",
-    "logo": "",
-    "group": "Uncategorized",
-    "url": "https://tvsen3.aynaott.com/Zht5VqBb/index.m3u8"
-  },
-  {
     "id": "019de785-3b6b-7874-988b-5d148182b02d",
     "name": "Hindi Movie Classic 24",
     "logo": "",
@@ -462,20 +469,6 @@
     "url": "https://tvsen6.aynaott.com/talkSPORT/index.m3u8"
   },
   {
-    "id": "019efa45-e6cf-77d1-ab66-0528b71c3826",
-    "name": "NTV Europe",
-    "logo": "",
-    "group": "Uncategorized",
-    "url": "https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/ntvuk00332211.stream/playlist.m3u8"
-  },
-  {
-    "id": "019de785-3bb9-7ee4-8c94-b23590436802",
-    "name": "HBO 2",
-    "logo": "",
-    "group": "Uncategorized",
-    "url": "https://tvsen3.aynaott.com/u3NjUrny/index.m3u8"
-  },
-  {
     "id": "019de785-3937-7e18-be86-47d2a7a4ab2d",
     "name": "Test Live TV",
     "logo": "",
@@ -488,6 +481,13 @@
     "logo": "",
     "group": "Uncategorized",
     "url": "https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/7ff57cc9046b4c188b51a0d506f36e7f/index_3.m3u8"
+  },
+  {
+    "id": "019de785-3a57-7892-b06f-caf61a17d1cb",
+    "name": "Goldmines Movies",
+    "logo": "",
+    "group": "Uncategorized",
+    "url": "https://tvsen3.aynaott.com/5CGfPvGp/index.m3u8"
   },
   {
     "id": "019de785-39a3-74dd-8ef6-fbe0295e1222",
@@ -523,13 +523,6 @@
     "logo": "",
     "group": "Uncategorized",
     "url": "https://tvsen3.aynaott.com/VamXuQH8/index.m3u8"
-  },
-  {
-    "id": "019de785-399b-79d8-9d87-854339381669",
-    "name": "Khushboo",
-    "logo": "",
-    "group": "Uncategorized",
-    "url": "https://tvsen6.aynaott.com/mzwbzfZ4/index.m3u8"
   },
   {
     "id": "019de785-39fd-7973-b24f-0a07344fa15f",
@@ -585,7 +578,7 @@
     "name": "YTV",
     "logo": "",
     "group": "Uncategorized",
-    "url": "https://tvsen3.aynaott.com/uYpFg3RV/index.m3u8"
+    "url": "https://tvsen6.aynaott.com/ytv/index.m3u8"
   },
   {
     "id": "019de785-39e6-7f60-8105-3113bd407d09",
@@ -609,11 +602,32 @@
     "url": "https://dfhsahpa45kk2.cloudfront.net/scheduler/scheduleMaster/476.m3u8"
   },
   {
-    "id": "019de785-3bc9-734a-a037-6bfc2379c3fc",
-    "name": "Pix 11",
+    "id": "019de785-3bb3-70ca-b613-205c5c22da6b",
+    "name": "Discovery Science",
     "logo": "",
     "group": "Uncategorized",
-    "url": "https://tvsen6.aynaott.com/srbynsrusnsytsrytyt/index.m3u8"
+    "url": "https://tvsen6.aynaott.com/discovery_science/index.m3u8"
+  },
+  {
+    "id": "019de785-3bc1-763c-b24e-c328f7336861",
+    "name": "HISTORY TV",
+    "logo": "",
+    "group": "Uncategorized",
+    "url": "https://tvsen5.aynaott.com/historyen/index.m3u8"
+  },
+  {
+    "id": "019de785-3bd1-7502-8aaf-aca55d0c6489",
+    "name": "TLC HD",
+    "logo": "",
+    "group": "Uncategorized",
+    "url": "https://tvsen6.aynaott.com/tlc_hd/index.m3u8"
+  },
+  {
+    "id": "019de785-3c08-74f1-942b-3613fd2d61cf",
+    "name": "Iqra Bangla",
+    "logo": "",
+    "group": "Uncategorized",
+    "url": "https://tvsen5.aynaott.com/iqrabangla/index.m3u8"
   },
   {
     "id": "019efa5d-2ef2-7732-99d5-9cae01288b1a",
@@ -672,6 +686,13 @@
     "url": "https://tvsen6.aynaott.com/CiPT1VTG8bVekeAZiibd/index.m3u8"
   },
   {
+    "id": "019de785-3a41-744d-9181-46d6365a8432",
+    "name": "Bharat Samachar",
+    "logo": "",
+    "group": "Uncategorized",
+    "url": "https://tvsen3.aynaott.com/m94BZDYb/index.m3u8"
+  },
+  {
     "id": "019de785-3c27-75af-aecc-b972908c76b3",
     "name": "Adventure Earth",
     "logo": "",
@@ -712,13 +733,6 @@
     "logo": "",
     "group": "Uncategorized",
     "url": "https://tvsen3.aynaott.com/TJcnZW3U/index.m3u8"
-  },
-  {
-    "id": "019de785-3c08-74f1-942b-3613fd2d61cf",
-    "name": "Iqra Bangla",
-    "logo": "",
-    "group": "Uncategorized",
-    "url": "https://tvsen3.aynaott.com/EuEy5mBW/index.m3u8"
   },
   {
     "id": "019de785-3c04-7852-b09a-dbcacbe4740e",
