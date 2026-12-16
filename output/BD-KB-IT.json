@@ -343,13 +343,6 @@
     "url": "https://feeds.intoday.in/hltapps/api/master.m3u8"
   },
   {
-    "id": "019de785-3a3c-71e5-8c69-161f0f895a02",
-    "name": "Republic TV Bharat",
-    "logo": "",
-    "group": "Uncategorized",
-    "url": "https://tvsen6.aynaott.com/faGd3tuq/index.m3u8"
-  },
-  {
     "id": "019de785-3b5b-7c37-a953-8eed8e882836",
     "name": "Sadhna Prime News",
     "logo": "",
@@ -434,13 +427,6 @@
     "url": "https://4397879b.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWRlX0ZJRkFQbHVzR2VybWFuX0hMUw/playlist.m3u8"
   },
   {
-    "id": "019de785-3993-7ccc-8bc0-184c2c761c69",
-    "name": "Thikana",
-    "logo": "",
-    "group": "Uncategorized",
-    "url": "https://5dd3981940faa.streamlock.net:443/thikanatv/thikanatv/playlist.m3u8"
-  },
-  {
     "id": "019de785-3b6b-7874-988b-5d148182b02d",
     "name": "Hindi Movie Classic 24",
     "logo": "",
@@ -469,6 +455,13 @@
     "url": "https://tvsen6.aynaott.com/talkSPORT/index.m3u8"
   },
   {
+    "id": "019efa45-e6cf-77d1-ab66-0528b71c3826",
+    "name": "NTV Europe",
+    "logo": "",
+    "group": "Uncategorized",
+    "url": "https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/ntvuk00332211.stream/playlist.m3u8"
+  },
+  {
     "id": "019de785-3937-7e18-be86-47d2a7a4ab2d",
     "name": "Test Live TV",
     "logo": "",
@@ -481,13 +474,6 @@
     "logo": "",
     "group": "Uncategorized",
     "url": "https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/7ff57cc9046b4c188b51a0d506f36e7f/index_3.m3u8"
-  },
-  {
-    "id": "019de785-3a57-7892-b06f-caf61a17d1cb",
-    "name": "Goldmines Movies",
-    "logo": "",
-    "group": "Uncategorized",
-    "url": "https://tvsen3.aynaott.com/5CGfPvGp/index.m3u8"
   },
   {
     "id": "019de785-39a3-74dd-8ef6-fbe0295e1222",
@@ -516,6 +502,13 @@
     "logo": "",
     "group": "Uncategorized",
     "url": "https://tvsen3.aynaott.com/wpa56Uk3/index.m3u8"
+  },
+  {
+    "id": "019de785-399b-79d8-9d87-854339381669",
+    "name": "Khushboo",
+    "logo": "",
+    "group": "Uncategorized",
+    "url": "https://tvsen6.aynaott.com/mzwbzfZ4/index.m3u8"
   },
   {
     "id": "019de785-3a55-70ed-9fa1-e0459e2294dc",
@@ -644,6 +637,13 @@
     "url": "https://cdn.mycloudstream.io/hls/live/broadcast/nro19k2h/index.m3u8"
   },
   {
+    "id": "019de785-3a32-7736-87ef-a8588bdc159f",
+    "name": "Kids TV",
+    "logo": "",
+    "group": "Uncategorized",
+    "url": "http://origin5.mediacdn.ru/live/kidstv/index.m3u8"
+  },
+  {
     "id": "019de785-3a1c-7a97-a58d-01d956ebcfe9",
     "name": "Discovery Family",
     "logo": "",
@@ -686,13 +686,6 @@
     "url": "https://tvsen6.aynaott.com/CiPT1VTG8bVekeAZiibd/index.m3u8"
   },
   {
-    "id": "019de785-3a41-744d-9181-46d6365a8432",
-    "name": "Bharat Samachar",
-    "logo": "",
-    "group": "Uncategorized",
-    "url": "https://tvsen3.aynaott.com/m94BZDYb/index.m3u8"
-  },
-  {
     "id": "019de785-3c27-75af-aecc-b972908c76b3",
     "name": "Adventure Earth",
     "logo": "",
@@ -705,13 +698,6 @@
     "logo": "",
     "group": "Uncategorized",
     "url": "https://a-cdn.klowdtv.com/live1/oan_720p/playlist.m3u8"
-  },
-  {
-    "id": "019de785-3c21-7676-9739-791cdaf8bcfc",
-    "name": "CMAC TV",
-    "logo": "",
-    "group": "Uncategorized",
-    "url": "https://reflect-vod-cmac.cablecast.tv/live-11/live/stream-2/live.m3u8"
   },
   {
     "id": "019de785-3be2-7139-8c0c-8009bd0b8c74",
@@ -747,6 +733,13 @@
     "logo": "",
     "group": "Uncategorized",
     "url": "https://livecdn.live247stream.com/discoverpakistan/web/playlist.m3u8"
+  },
+  {
+    "id": "019de785-3a57-7892-b06f-caf61a17d1cb",
+    "name": "Goldmines Movies",
+    "logo": "",
+    "group": "Uncategorized",
+    "url": "https://tvsen3.aynaott.com/5CGfPvGp/index.m3u8"
   },
   {
     "id": "019de785-3a47-7ef0-a5aa-b31bc6b7d02e",
