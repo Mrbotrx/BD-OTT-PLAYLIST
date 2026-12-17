@@ -203,13 +203,6 @@
     "url": "https://tvsen6.aynaott.com/xdfhdjhfjjAAAFGSDGG/index.m3u8"
   },
   {
-    "id": "019de785-397e-718c-b601-253c31a282eb",
-    "name": "Bijoy TV",
-    "logo": "",
-    "group": "Uncategorized",
-    "url": "https://tvsen6.aynaott.com/N8XfbsdhsdhAD/index.m3u8"
-  },
-  {
     "id": "019de785-3980-7029-a5ea-c1e27b34c6d7",
     "name": "Global TV",
     "logo": "",
@@ -236,6 +229,13 @@
     "logo": "",
     "group": "Uncategorized",
     "url": "https://tvsen6.aynaott.com/TjGR1cgnhxfhxfgnfgnj/index.m3u8"
+  },
+  {
+    "id": "019de785-393b-7285-8d1f-87bdfc695eb2",
+    "name": "Sangeet Bangla",
+    "logo": "",
+    "group": "Uncategorized",
+    "url": "https://tvsen6.aynaott.com/hT5jHczt/index.m3u8"
   },
   {
     "id": "019efa5d-2ed5-7e82-9979-3e47ea154aa7",
@@ -334,6 +334,13 @@
     "logo": "",
     "group": "Uncategorized",
     "url": "https://tvsen6.aynaott.com/faGd3tuq/index.m3u8"
+  },
+  {
+    "id": "019de785-3a41-744d-9181-46d6365a8432",
+    "name": "Bharat Samachar",
+    "logo": "",
+    "group": "Uncategorized",
+    "url": "https://tvsen3.aynaott.com/m94BZDYb/index.m3u8"
   },
   {
     "id": "019de785-3b59-7a32-a356-afc80c069215",
@@ -483,18 +490,18 @@
     "url": "https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/7ff57cc9046b4c188b51a0d506f36e7f/index_3.m3u8"
   },
   {
-    "id": "019de785-39a3-74dd-8ef6-fbe0295e1222",
-    "name": "kolkata TV",
-    "logo": "",
-    "group": "Uncategorized",
-    "url": "https://tvsen6.aynaott.com/kolkatatv/index.m3u8"
-  },
-  {
     "id": "019efa45-db24-7232-933d-0105a23669d7",
     "name": "Drama 24",
     "logo": "",
     "group": "Uncategorized",
     "url": "https://vods2.aynaott.com/gseriesDrama/index.m3u8"
+  },
+  {
+    "id": "019de785-39a3-74dd-8ef6-fbe0295e1222",
+    "name": "kolkata TV",
+    "logo": "",
+    "group": "Uncategorized",
+    "url": "https://tvsen6.aynaott.com/kolkatatv/index.m3u8"
   },
   {
     "id": "019de785-3a57-7892-b06f-caf61a17d1cb",
@@ -523,6 +530,13 @@
     "logo": "",
     "group": "Uncategorized",
     "url": "https://tvsen6.aynaott.com/mzwbzfZ4/index.m3u8"
+  },
+  {
+    "id": "019de785-3a55-70ed-9fa1-e0459e2294dc",
+    "name": "Goldmines",
+    "logo": "",
+    "group": "Uncategorized",
+    "url": "https://tvsen3.aynaott.com/VamXuQH8/index.m3u8"
   },
   {
     "id": "019de785-39fd-7973-b24f-0a07344fa15f",
@@ -747,5 +761,12 @@
     "logo": "",
     "group": "Uncategorized",
     "url": "https://dyjmyiv3bp2ez.cloudfront.net/pub-iotv9banaen8yq/liveabr/playlist.m3u8"
+  },
+  {
+    "id": "019de785-3a38-7452-8cf2-98336ef120ff",
+    "name": "Network 10",
+    "logo": "",
+    "group": "Uncategorized",
+    "url": "https://tvsen6.aynaott.com/3Cb2WLFz/index.m3u8"
   }
 ]
