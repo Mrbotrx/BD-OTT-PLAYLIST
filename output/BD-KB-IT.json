@@ -32,7 +32,7 @@
     "name": "ATN Bangla",
     "logo": "",
     "group": "Uncategorized",
-    "url": "https://tvsen5.aynaott.com/xftyxmxymnmyumytu/index.m3u8"
+    "url": "https://tvsen5.aynaott.com/xftyxmxymnmAF/index.m3u8"
   },
   {
     "id": "019de785-395b-7132-9cc9-b3571e766644",
@@ -238,20 +238,6 @@
     "url": "https://tvsen6.aynaott.com/TjGR1cgnhxfhxfgnfgnj/index.m3u8"
   },
   {
-    "id": "019de785-393b-7285-8d1f-87bdfc695eb2",
-    "name": "Sangeet Bangla",
-    "logo": "",
-    "group": "Uncategorized",
-    "url": "https://tvsen6.aynaott.com/hT5jHczt/index.m3u8"
-  },
-  {
-    "id": "019efa5d-2ed5-7e82-9979-3e47ea154aa7",
-    "name": "News",
-    "logo": "",
-    "group": "Uncategorized",
-    "url": "https://tvsen7.aynaott.com/BBCNews/index.m3u8"
-  },
-  {
     "id": "019de785-3b86-739c-ae1e-0e7c43b5b36d",
     "name": "DW News",
     "logo": "",
@@ -264,6 +250,13 @@
     "logo": "",
     "group": "Uncategorized",
     "url": "https://tvsen6.aynaott.com/cnndrhzdrhdhhbg/index.m3u8"
+  },
+  {
+    "id": "019de785-3b82-7f2d-a547-3c57eaa3dc10",
+    "name": "Aljazeera News",
+    "logo": "",
+    "group": "Uncategorized",
+    "url": "https://tvsen5.aynaott.com/euNaV2R5/index.m3u8"
   },
   {
     "id": "019de785-3b88-7be1-b385-a9648ad6a2cd",
@@ -327,6 +320,20 @@
     "logo": "",
     "group": "Uncategorized",
     "url": "https://feeds.intoday.in/hltapps/api/master.m3u8"
+  },
+  {
+    "id": "019de785-3a3c-71e5-8c69-161f0f895a02",
+    "name": "Republic TV Bharat",
+    "logo": "",
+    "group": "Uncategorized",
+    "url": "https://tvsen6.aynaott.com/faGd3tuq/index.m3u8"
+  },
+  {
+    "id": "019de785-3a41-744d-9181-46d6365a8432",
+    "name": "Bharat Samachar",
+    "logo": "",
+    "group": "Uncategorized",
+    "url": "https://tvsen3.aynaott.com/m94BZDYb/index.m3u8"
   },
   {
     "id": "019de785-3b59-7a32-a356-afc80c069215",
@@ -420,6 +427,13 @@
     "url": "https://4397879b.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWRlX0ZJRkFQbHVzR2VybWFuX0hMUw/playlist.m3u8"
   },
   {
+    "id": "019de785-3993-7ccc-8bc0-184c2c761c69",
+    "name": "Thikana",
+    "logo": "",
+    "group": "Uncategorized",
+    "url": "https://5dd3981940faa.streamlock.net:443/thikanatv/thikanatv/playlist.m3u8"
+  },
+  {
     "id": "019de785-3b6b-7874-988b-5d148182b02d",
     "name": "Hindi Movie Classic 24",
     "logo": "",
@@ -446,13 +460,6 @@
     "logo": "",
     "group": "Uncategorized",
     "url": "https://tvsen6.aynaott.com/talkSPORTAdsdgsdfg/index.m3u8"
-  },
-  {
-    "id": "019efa45-e6cf-77d1-ab66-0528b71c3826",
-    "name": "NTV Europe",
-    "logo": "",
-    "group": "Uncategorized",
-    "url": "https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/ntvuk00332211.stream/playlist.m3u8"
   },
   {
     "id": "019de785-3937-7e18-be86-47d2a7a4ab2d",
@@ -504,6 +511,13 @@
     "url": "https://tvsen3.aynaott.com/wpa56Uk3/index.m3u8"
   },
   {
+    "id": "019de785-399b-79d8-9d87-854339381669",
+    "name": "Khushboo",
+    "logo": "",
+    "group": "Uncategorized",
+    "url": "https://tvsen6.aynaott.com/mzwbzfZ4/index.m3u8"
+  },
+  {
     "id": "019de785-3a55-70ed-9fa1-e0459e2294dc",
     "name": "Goldmines",
     "logo": "",
@@ -530,13 +544,6 @@
     "logo": "",
     "group": "Uncategorized",
     "url": "https://tvsen6.aynaott.com/beinsportssftjsfhh/index.m3u8"
-  },
-  {
-    "id": "019dd930-8ca8-7108-a445-824ff552eb09",
-    "name": "Latest Live Tvs",
-    "logo": "",
-    "group": "Uncategorized",
-    "url": "https://g4wlkwx8l23a-hls-live.5centscdn.com/HUM/271ddf829afeece44d8732757fba1a66.sdp/playlist_dvr.m3u8"
   },
   {
     "id": "019f9d1e-903a-70f7-b217-aabdbdc97163",
@@ -658,6 +665,13 @@
     "url": "https://tvsen6.aynaott.com/CiPT1VTG8bVekeAZiibd/index.m3u8"
   },
   {
+    "id": "019de785-3b7d-74a7-8be1-7bd2335ecb31",
+    "name": "BBC News",
+    "logo": "",
+    "group": "Uncategorized",
+    "url": "https://tvsen7.aynaott.com/BBCNews/index.m3u8"
+  },
+  {
     "id": "019de785-3c27-75af-aecc-b972908c76b3",
     "name": "Adventure Earth",
     "logo": "",
@@ -670,13 +684,6 @@
     "logo": "",
     "group": "Uncategorized",
     "url": "https://a-cdn.klowdtv.com/live1/oan_720p/playlist.m3u8"
-  },
-  {
-    "id": "019de785-3c21-7676-9739-791cdaf8bcfc",
-    "name": "CMAC TV",
-    "logo": "",
-    "group": "Uncategorized",
-    "url": "https://reflect-vod-cmac.cablecast.tv/live-11/live/stream-2/live.m3u8"
   },
   {
     "id": "019de785-3be2-7139-8c0c-8009bd0b8c74",
@@ -742,24 +749,10 @@
     "url": "https://server.thelegitpro.in/rongeentv/rongeentv/tracks-v1a1/mono.m3u8"
   },
   {
-    "id": "019de785-399b-79d8-9d87-854339381669",
-    "name": "Khushboo",
-    "logo": "",
-    "group": "Uncategorized",
-    "url": "https://tvsen6.aynaott.com/mzwbzfZ4/index.m3u8"
-  },
-  {
     "id": "019de785-399f-7d6a-9f41-dc7f834b3300",
     "name": "TV9 Bangla",
     "logo": "",
     "group": "Uncategorized",
     "url": "https://dyjmyiv3bp2ez.cloudfront.net/pub-iotv9banaen8yq/liveabr/playlist.m3u8"
-  },
-  {
-    "id": "019de785-3a38-7452-8cf2-98336ef120ff",
-    "name": "Network 10",
-    "logo": "",
-    "group": "Uncategorized",
-    "url": "https://tvsen6.aynaott.com/3Cb2WLFz/index.m3u8"
   }
 ]
