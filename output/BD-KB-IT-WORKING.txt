@@ -33,6 +33,7 @@ https://tvsen6.aynaott.com/y0q9eFAuquAfgjxdfhdhh/index.m3u8
 https://tvsen6.aynaott.com/XMpHxfjAShSDg/index.m3u8
 https://tvsen6.aynaott.com/LeUAsthsyhAsdfdBf/index.m3u8
 https://tvsen6.aynaott.com/TjGR1cgnhxfhxfgnfgnj/index.m3u8
+https://tvsen6.aynaott.com/hT5jHczt/index.m3u8
 https://tvsen7.aynaott.com/BBCNews/index.m3u8
 https://tvsen6.aynaott.com/Qq3s5WR2/index.m3u8
 https://tvsen6.aynaott.com/cnndrhzdrhdhhbg/index.m3u8
@@ -46,7 +47,10 @@ https://tvsen5.aynaott.com/skynews/index.m3u8
 https://tvsen6.aynaott.com/4XcqdofghuAsdsdfS/index.m3u8
 https://mediaserver.abnvideos.com/streams/abnurdu.m3u8
 https://feeds.intoday.in/hltapps/api/master.m3u8
+https://tvsen6.aynaott.com/faGd3tuq/index.m3u8
 https://tvsen3.aynaott.com/m94BZDYb/index.m3u8
+https://tvsen6.aynaott.com/TaVfw58T/index.m3u8
+https://tvsen3.aynaott.com/P2hjvFHV/index.m3u8
 https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg00684-accuweather-accuweather-plex/playlist.m3u8
 https://247wlive.foxweather.com/stream/index.m3u8
 https://jukin-weatherspy-2-in.samsung.wurl.tv/playlist.m3u8
@@ -87,14 +91,13 @@ https://tvsen5.aynaott.com/discoveryfamilyASfra/index.m3u8
 https://tvsen6.aynaott.com/discovery_scienceAFF/index.m3u8
 https://2-fss-2.streamhoster.com/pl_140/amlst:200914-1298290/playlist.m3u8
 https://cdn.mycloudstream.io/hls/live/broadcast/nro19k2h/index.m3u8
-http://origin5.mediacdn.ru/live/kidstv/index.m3u8
 https://s.emisoras.tv:8081/diostevekids/index.m3u8
 https://moonbug-rokuus.amagi.tv/playlist.m3u8
 https://3abn.bozztv.com/3abn2/Kids_live/smil:Kids_live.smil/playlist.m3u8
+https://tvsen6.aynaott.com/TVCArabicKids/index.m3u8
 https://tvsen6.aynaott.com/CiPT1VTG8bVekeAZiibd/index.m3u8
 https://autentic-adventure-earth-1-eu.rakuten.wurl.tv/playlist.m3u8
 https://a-cdn.klowdtv.com/live1/oan_720p/playlist.m3u8
-https://reflect-vod-cmac.cablecast.tv/live-11/live/stream-2/live.m3u8
 https://27c980761ff9437d929e64647afe183a.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/RakutenTV-eu_TravelXP/playlist.m3u8
 https://tvsen3.aynaott.com/z24qLsqV/index.m3u8
 https://tvsen3.aynaott.com/TJcnZW3U/index.m3u8
