@@ -245,13 +245,6 @@
     "url": "https://tvsen6.aynaott.com/hT5jHczt/index.m3u8"
   },
   {
-    "id": "019efa5d-2ed5-7e82-9979-3e47ea154aa7",
-    "name": "News",
-    "logo": "",
-    "group": "Uncategorized",
-    "url": "https://tvsen7.aynaott.com/BBCNews/index.m3u8"
-  },
-  {
     "id": "019de785-3b86-739c-ae1e-0e7c43b5b36d",
     "name": "DW News",
     "logo": "",
@@ -336,18 +329,11 @@
     "url": "https://feeds.intoday.in/hltapps/api/master.m3u8"
   },
   {
-    "id": "019de785-3a3c-71e5-8c69-161f0f895a02",
-    "name": "Republic TV Bharat",
+    "id": "019de785-3b59-7a32-a356-afc80c069215",
+    "name": "News 1 India",
     "logo": "",
     "group": "Uncategorized",
-    "url": "https://tvsen6.aynaott.com/faGd3tuq/index.m3u8"
-  },
-  {
-    "id": "019de785-3a41-744d-9181-46d6365a8432",
-    "name": "Bharat Samachar",
-    "logo": "",
-    "group": "Uncategorized",
-    "url": "https://tvsen3.aynaott.com/m94BZDYb/index.m3u8"
+    "url": "https://tvsen6.aynaott.com/TaVfw58T/index.m3u8"
   },
   {
     "id": "019de785-3bfa-71a7-92c2-a1cad28b99e5",
@@ -516,6 +502,13 @@
     "logo": "",
     "group": "Uncategorized",
     "url": "https://tvsen3.aynaott.com/wpa56Uk3/index.m3u8"
+  },
+  {
+    "id": "019de785-399b-79d8-9d87-854339381669",
+    "name": "Khushboo",
+    "logo": "",
+    "group": "Uncategorized",
+    "url": "https://tvsen6.aynaott.com/mzwbzfZ4/index.m3u8"
   },
   {
     "id": "019de785-3a55-70ed-9fa1-e0459e2294dc",
@@ -747,5 +740,12 @@
     "logo": "",
     "group": "Uncategorized",
     "url": "https://dyjmyiv3bp2ez.cloudfront.net/pub-iotv9banaen8yq/liveabr/playlist.m3u8"
+  },
+  {
+    "id": "019de785-3a38-7452-8cf2-98336ef120ff",
+    "name": "Network 10",
+    "logo": "",
+    "group": "Uncategorized",
+    "url": "https://tvsen6.aynaott.com/3Cb2WLFz/index.m3u8"
   }
 ]
