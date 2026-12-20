@@ -88,21 +88,21 @@
     "name": "DBC News",
     "logo": "",
     "group": "Uncategorized",
-    "url": "https://tvsen6.aynaott.com/pF66TkzxfnunSFSdS/index.m3u8"
+    "url": "https://tvsen6.aynaott.com/pF66TkzxfnunSF/index.m3u8"
   },
   {
     "id": "019de785-3947-7f58-bf5b-525377fb71bd",
     "name": "ATN News",
     "logo": "",
     "group": "Uncategorized",
-    "url": "https://tvsen6.aynaott.com/da6WMXAksrtyhFg/index.m3u8"
+    "url": "https://tvsen6.aynaott.com/da6WMXAksrtyh/index.m3u8"
   },
   {
     "id": "019de785-3a0f-7a8d-aa40-1bc1d60c9817",
     "name": "TNT Sport 1",
     "logo": "",
     "group": "Uncategorized",
-    "url": "https://tvsen5.aynaott.com/asdfadsf/index.m3u8"
+    "url": "https://tvsen5.aynaott.com/asdfadsfAWERve46/index.m3u8"
   },
   {
     "id": "019de785-3962-77a1-8f50-c541bb5a02c7",
@@ -336,11 +336,18 @@
     "url": "https://feeds.intoday.in/hltapps/api/master.m3u8"
   },
   {
-    "id": "019de785-3b59-7a32-a356-afc80c069215",
-    "name": "News 1 India",
+    "id": "019de785-3a3c-71e5-8c69-161f0f895a02",
+    "name": "Republic TV Bharat",
     "logo": "",
     "group": "Uncategorized",
-    "url": "https://tvsen6.aynaott.com/TaVfw58T/index.m3u8"
+    "url": "https://tvsen6.aynaott.com/faGd3tuq/index.m3u8"
+  },
+  {
+    "id": "019de785-3a41-744d-9181-46d6365a8432",
+    "name": "Bharat Samachar",
+    "logo": "",
+    "group": "Uncategorized",
+    "url": "https://tvsen3.aynaott.com/m94BZDYb/index.m3u8"
   },
   {
     "id": "019de785-3bfa-71a7-92c2-a1cad28b99e5",
@@ -375,7 +382,7 @@
     "name": "Fox 5",
     "logo": "",
     "group": "Uncategorized",
-    "url": "https://tvsen6.aynaott.com/fox5dfjusdruj/index.m3u8"
+    "url": "https://tvsen6.aynaott.com/fox5dfjusdAFadefg/index.m3u8"
   },
   {
     "id": "019de785-3ba2-744b-8df9-2fbba4e15303",
@@ -441,6 +448,13 @@
     "url": "https://tvsen3.aynaott.com/7mm4pwCy/index.m3u8"
   },
   {
+    "id": "019efa45-e724-7ca0-90fd-8a837b01220c",
+    "name": "Goldmines Bollywood",
+    "logo": "",
+    "group": "Uncategorized",
+    "url": "https://tvsen6.aynaott.com/55xNrLdf/index.m3u8"
+  },
+  {
     "id": "019efa45-eb97-7633-b4b2-682cef878a7e",
     "name": "Talk Sport",
     "logo": "",
@@ -497,13 +511,6 @@
     "url": "https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/eea68b79-bfe2-451e-a227-d637a5b9548a/manifest.m3u8"
   },
   {
-    "id": "019de785-399b-79d8-9d87-854339381669",
-    "name": "Khushboo",
-    "logo": "",
-    "group": "Uncategorized",
-    "url": "https://tvsen6.aynaott.com/mzwbzfZ4/index.m3u8"
-  },
-  {
     "id": "019de785-3bb5-776c-a07f-e00276c4629e",
     "name": "Animal Planet HD",
     "logo": "",
@@ -550,7 +557,7 @@
     "name": "Amc",
     "logo": "",
     "group": "Uncategorized",
-    "url": "https://tvsen6.aynaott.com/sdgavberybaebyASDDFsgf/index.m3u8"
+    "url": "https://tvsen6.aynaott.com/sdgavberybaebyA/index.m3u8"
   },
   {
     "id": "019efa45-eb56-7241-b7d5-ebb6c8209ebb",
@@ -588,18 +595,18 @@
     "url": "https://dfhsahpa45kk2.cloudfront.net/scheduler/scheduleMaster/476.m3u8"
   },
   {
-    "id": "019de785-3bd5-71a5-8724-86b9aae512ae",
-    "name": "Food Network",
+    "id": "019de785-3be0-7c5b-ad73-e7b18ab18245",
+    "name": "Travel Channel",
     "logo": "",
     "group": "Uncategorized",
-    "url": "https://tvsen6.aynaott.com/foodnetworkdrtyu/index.m3u8"
+    "url": "https://tvsen6.aynaott.com/travelxpe5hsrt6/index.m3u8"
   },
   {
-    "id": "019de785-3a1c-7a97-a58d-01d956ebcfe9",
-    "name": "Discovery Family",
+    "id": "019de785-3bd1-7502-8aaf-aca55d0c6489",
+    "name": "TLC HD",
     "logo": "",
     "group": "Uncategorized",
-    "url": "https://tvsen5.aynaott.com/discoveryfamilyASfra/index.m3u8"
+    "url": "https://tvsen6.aynaott.com/tlc_hdASETfbseht/index.m3u8"
   },
   {
     "id": "019efa5d-2ef2-7732-99d5-9cae01288b1a",
@@ -614,6 +621,13 @@
     "logo": "",
     "group": "Uncategorized",
     "url": "https://cdn.mycloudstream.io/hls/live/broadcast/nro19k2h/index.m3u8"
+  },
+  {
+    "id": "019de785-3a1c-7a97-a58d-01d956ebcfe9",
+    "name": "Discovery Family",
+    "logo": "",
+    "group": "Uncategorized",
+    "url": "https://tvsen5.aynaott.com/discoveryfamilyASfra/index.m3u8"
   },
   {
     "id": "019de785-3a2a-7029-93bc-c12049a5d8d9",
@@ -651,11 +665,11 @@
     "url": "https://tvsen6.aynaott.com/CiPT1VTG8bVekeAZiibd/index.m3u8"
   },
   {
-    "id": "019de785-3a41-744d-9181-46d6365a8432",
-    "name": "Bharat Samachar",
+    "id": "019de785-3b5b-7c37-a953-8eed8e882836",
+    "name": "Sadhna Prime News",
     "logo": "",
     "group": "Uncategorized",
-    "url": "https://tvsen3.aynaott.com/m94BZDYb/index.m3u8"
+    "url": "https://tvsen3.aynaott.com/P2hjvFHV/index.m3u8"
   },
   {
     "id": "019de785-3c27-75af-aecc-b972908c76b3",
@@ -670,13 +684,6 @@
     "logo": "",
     "group": "Uncategorized",
     "url": "https://a-cdn.klowdtv.com/live1/oan_720p/playlist.m3u8"
-  },
-  {
-    "id": "019de785-3c21-7676-9739-791cdaf8bcfc",
-    "name": "CMAC TV",
-    "logo": "",
-    "group": "Uncategorized",
-    "url": "https://reflect-vod-cmac.cablecast.tv/live-11/live/stream-2/live.m3u8"
   },
   {
     "id": "019de785-3be2-7139-8c0c-8009bd0b8c74",
@@ -728,13 +735,6 @@
     "url": "https://tvsen6.aynaott.com/sMqhLN6n/index.m3u8"
   },
   {
-    "id": "019de785-3be0-7c5b-ad73-e7b18ab18245",
-    "name": "Travel Channel",
-    "logo": "",
-    "group": "Uncategorized",
-    "url": "https://tvsen3.aynaott.com/sFwCR6Fu/index.m3u8"
-  },
-  {
     "id": "019de785-39ad-7bd5-95f1-d0704eb7f985",
     "name": "Rongeen TV",
     "logo": "",
@@ -747,12 +747,5 @@
     "logo": "",
     "group": "Uncategorized",
     "url": "https://dyjmyiv3bp2ez.cloudfront.net/pub-iotv9banaen8yq/liveabr/playlist.m3u8"
-  },
-  {
-    "id": "019de785-3a38-7452-8cf2-98336ef120ff",
-    "name": "Network 10",
-    "logo": "",
-    "group": "Uncategorized",
-    "url": "https://tvsen6.aynaott.com/3Cb2WLFz/index.m3u8"
   }
 ]
