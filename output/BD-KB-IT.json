@@ -7,13 +7,6 @@
     "url": "https://tvsen5.aynaott.com/xftyxmxymnmAF/index.m3u8"
   },
   {
-    "id": "019de785-39bc-7bd5-b9e5-bab23ceba9ea",
-    "name": "PTV Sports",
-    "logo": "",
-    "group": "Uncategorized",
-    "url": "https://tvsen5.aynaott.com/kP9vX2mZ7qL5/index.m3u8"
-  },
-  {
     "id": "019de785-39ef-748a-9af9-aa3d3f488760",
     "name": "NFL Network",
     "logo": "",
@@ -40,13 +33,6 @@
     "logo": "",
     "group": "Uncategorized",
     "url": "https://tvsen7.aynaott.com/BBCNews/index.m3u8"
-  },
-  {
-    "id": "019de785-3b80-71c1-84a7-8a74b1a63534",
-    "name": "CNN",
-    "logo": "",
-    "group": "Uncategorized",
-    "url": "https://tvsen6.aynaott.com/cnndrhzdrhdhhbg/index.m3u8"
   },
   {
     "id": "019de785-3b88-7be1-b385-a9648ad6a2cd",
@@ -112,27 +98,6 @@
     "url": "https://feeds.intoday.in/hltapps/api/master.m3u8"
   },
   {
-    "id": "019de785-3a3c-71e5-8c69-161f0f895a02",
-    "name": "Republic TV Bharat",
-    "logo": "",
-    "group": "Uncategorized",
-    "url": "https://tvsen6.aynaott.com/faGd3tuq/index.m3u8"
-  },
-  {
-    "id": "019de785-3b59-7a32-a356-afc80c069215",
-    "name": "News 1 India",
-    "logo": "",
-    "group": "Uncategorized",
-    "url": "https://tvsen6.aynaott.com/TaVfw58T/index.m3u8"
-  },
-  {
-    "id": "019de785-3b5b-7c37-a953-8eed8e882836",
-    "name": "Sadhna Prime News",
-    "logo": "",
-    "group": "Uncategorized",
-    "url": "https://tvsen3.aynaott.com/P2hjvFHV/index.m3u8"
-  },
-  {
     "id": "019de785-3bfa-71a7-92c2-a1cad28b99e5",
     "name": "Accu Weather",
     "logo": "",
@@ -145,6 +110,13 @@
     "logo": "",
     "group": "Uncategorized",
     "url": "https://247wlive.foxweather.com/stream/index.m3u8"
+  },
+  {
+    "id": "019de785-3bfe-7a3a-920f-aa4ed99d20ac",
+    "name": "Sky News Weather",
+    "logo": "",
+    "group": "Uncategorized",
+    "url": "https://distro001-gb-hls1-prd.delivery.skycdp.com/easel_cdn/ngrp:weather_loop.stream_all/playlist.m3u8"
   },
   {
     "id": "019de785-3c00-718e-9487-01b8e71feb2d",
@@ -180,6 +152,13 @@
     "logo": "",
     "group": "Uncategorized",
     "url": "https://tvsen7.aynaott.com/USA/index.m3u8"
+  },
+  {
+    "id": "019de785-3bc7-7ba1-b72d-13662809fa0b",
+    "name": "FX TV",
+    "logo": "",
+    "group": "Uncategorized",
+    "url": "https://tvsen3.aynaott.com/jTqkTE8W/index.m3u8"
   },
   {
     "id": "019de785-3baa-7783-bf80-236068ce4990",
@@ -224,13 +203,6 @@
     "url": "https://tvsen3.aynaott.com/7mm4pwCy/index.m3u8"
   },
   {
-    "id": "019efa45-e724-7ca0-90fd-8a837b01220c",
-    "name": "Goldmines Bollywood",
-    "logo": "",
-    "group": "Uncategorized",
-    "url": "https://tvsen6.aynaott.com/55xNrLdf/index.m3u8"
-  },
-  {
     "id": "019efa45-eb97-7633-b4b2-682cef878a7e",
     "name": "Talk Sport",
     "logo": "",
@@ -266,20 +238,6 @@
     "url": "https://vods2.aynaott.com/gseriesDrama/index.m3u8"
   },
   {
-    "id": "019de785-39a3-74dd-8ef6-fbe0295e1222",
-    "name": "kolkata TV",
-    "logo": "",
-    "group": "Uncategorized",
-    "url": "https://tvsen6.aynaott.com/kolkatatv/index.m3u8"
-  },
-  {
-    "id": "019de785-3a57-7892-b06f-caf61a17d1cb",
-    "name": "Goldmines Movies",
-    "logo": "",
-    "group": "Uncategorized",
-    "url": "https://tvsen3.aynaott.com/5CGfPvGp/index.m3u8"
-  },
-  {
     "id": "019de785-3a07-7ed8-95b9-91d3fcaea7c0",
     "name": "Sports Fishing TV",
     "logo": "",
@@ -292,13 +250,6 @@
     "logo": "",
     "group": "Uncategorized",
     "url": "https://tvsen3.aynaott.com/wpa56Uk3/index.m3u8"
-  },
-  {
-    "id": "019de785-3a55-70ed-9fa1-e0459e2294dc",
-    "name": "Goldmines",
-    "logo": "",
-    "group": "Uncategorized",
-    "url": "https://tvsen3.aynaott.com/VamXuQH8/index.m3u8"
   },
   {
     "id": "019de785-39fd-7973-b24f-0a07344fa15f",
@@ -434,13 +385,6 @@
     "url": "https://tvsen6.aynaott.com/TVCArabicKids/index.m3u8"
   },
   {
-    "id": "019de785-3a49-76c5-baa6-12c71aa6e36e",
-    "name": "9x Jalwa",
-    "logo": "",
-    "group": "Uncategorized",
-    "url": "https://tvsen6.aynaott.com/CiPT1VTG8bVekeAZiibd/index.m3u8"
-  },
-  {
     "id": "019de785-3c27-75af-aecc-b972908c76b3",
     "name": "Adventure Earth",
     "logo": "",
@@ -497,13 +441,6 @@
     "url": "https://livecdn.live247stream.com/discoverpakistan/web/playlist.m3u8"
   },
   {
-    "id": "019de785-3a47-7ef0-a5aa-b31bc6b7d02e",
-    "name": "9X Tashan",
-    "logo": "",
-    "group": "Uncategorized",
-    "url": "https://tvsen6.aynaott.com/sMqhLN6n/index.m3u8"
-  },
-  {
     "id": "019de785-39ad-7bd5-95f1-d0704eb7f985",
     "name": "Rongeen TV",
     "logo": "",
@@ -516,12 +453,5 @@
     "logo": "",
     "group": "Uncategorized",
     "url": "https://dyjmyiv3bp2ez.cloudfront.net/pub-iotv9banaen8yq/liveabr/playlist.m3u8"
-  },
-  {
-    "id": "019de785-3a38-7452-8cf2-98336ef120ff",
-    "name": "Network 10",
-    "logo": "",
-    "group": "Uncategorized",
-    "url": "https://tvsen6.aynaott.com/3Cb2WLFz/index.m3u8"
   }
 ]
