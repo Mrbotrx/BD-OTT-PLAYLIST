@@ -168,6 +168,13 @@
     "url": "https://tvsen6.aynaott.com/AfafgAdoetRtWZM57/index.m3u8"
   },
   {
+    "id": "019de785-3970-7fa3-a850-d2ca0e07c1e0",
+    "name": "Channel 9",
+    "logo": "",
+    "group": "Uncategorized",
+    "url": "https://tvsen6.aynaott.com/kajlsd57jnzxyo/index.m3u8"
+  },
+  {
     "id": "019de785-396e-7c75-b530-cb197f010279",
     "name": "Asian TV",
     "logo": "",
@@ -455,13 +462,6 @@
     "url": "https://tvsen3.aynaott.com/7mm4pwCy/index.m3u8"
   },
   {
-    "id": "019efa45-e724-7ca0-90fd-8a837b01220c",
-    "name": "Goldmines Bollywood",
-    "logo": "",
-    "group": "Uncategorized",
-    "url": "https://tvsen6.aynaott.com/55xNrLdf/index.m3u8"
-  },
-  {
     "id": "019efa45-eb97-7633-b4b2-682cef878a7e",
     "name": "Talk Sport",
     "logo": "",
@@ -502,13 +502,6 @@
     "logo": "",
     "group": "Uncategorized",
     "url": "https://tvsen6.aynaott.com/kolkatatv/index.m3u8"
-  },
-  {
-    "id": "019de785-3a57-7892-b06f-caf61a17d1cb",
-    "name": "Goldmines Movies",
-    "logo": "",
-    "group": "Uncategorized",
-    "url": "https://tvsen3.aynaott.com/5CGfPvGp/index.m3u8"
   },
   {
     "id": "019de785-3a07-7ed8-95b9-91d3fcaea7c0",
@@ -679,6 +672,20 @@
     "url": "https://autentic-adventure-earth-1-eu.rakuten.wurl.tv/playlist.m3u8"
   },
   {
+    "id": "019de785-3c29-7f47-bacb-ad12c787ba00",
+    "name": "OAN",
+    "logo": "",
+    "group": "Uncategorized",
+    "url": "https://a-cdn.klowdtv.com/live1/oan_720p/playlist.m3u8"
+  },
+  {
+    "id": "019de785-3c21-7676-9739-791cdaf8bcfc",
+    "name": "CMAC TV",
+    "logo": "",
+    "group": "Uncategorized",
+    "url": "https://reflect-vod-cmac.cablecast.tv/live-11/live/stream-2/live.m3u8"
+  },
+  {
     "id": "019de785-3be2-7139-8c0c-8009bd0b8c74",
     "name": "Travel XP",
     "logo": "",
@@ -721,13 +728,6 @@
     "url": "https://livecdn.live247stream.com/discoverpakistan/web/playlist.m3u8"
   },
   {
-    "id": "019de785-3a47-7ef0-a5aa-b31bc6b7d02e",
-    "name": "9X Tashan",
-    "logo": "",
-    "group": "Uncategorized",
-    "url": "https://tvsen6.aynaott.com/sMqhLN6n/index.m3u8"
-  },
-  {
     "id": "019de785-39ad-7bd5-95f1-d0704eb7f985",
     "name": "Rongeen TV",
     "logo": "",
@@ -747,5 +747,12 @@
     "logo": "",
     "group": "Uncategorized",
     "url": "https://dyjmyiv3bp2ez.cloudfront.net/pub-iotv9banaen8yq/liveabr/playlist.m3u8"
+  },
+  {
+    "id": "019de785-3a38-7452-8cf2-98336ef120ff",
+    "name": "Network 10",
+    "logo": "",
+    "group": "Uncategorized",
+    "url": "https://tvsen6.aynaott.com/3Cb2WLFz/index.m3u8"
   }
 ]
