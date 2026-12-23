@@ -350,11 +350,11 @@
     "url": "https://tvsen6.aynaott.com/faGd3tuq/index.m3u8"
   },
   {
-    "id": "019de785-3b59-7a32-a356-afc80c069215",
-    "name": "News 1 India",
+    "id": "019de785-3b5b-7c37-a953-8eed8e882836",
+    "name": "Sadhna Prime News",
     "logo": "",
     "group": "Uncategorized",
-    "url": "https://tvsen6.aynaott.com/TaVfw58T/index.m3u8"
+    "url": "https://tvsen3.aynaott.com/P2hjvFHV/index.m3u8"
   },
   {
     "id": "019de785-3bfa-71a7-92c2-a1cad28b99e5",
@@ -532,11 +532,11 @@
     "url": "https://tvsen3.aynaott.com/wpa56Uk3/index.m3u8"
   },
   {
-    "id": "019de785-3a55-70ed-9fa1-e0459e2294dc",
-    "name": "Goldmines",
+    "id": "019de785-39de-7743-b801-2f7bd6007fe5",
+    "name": "Goal TV",
     "logo": "",
     "group": "Uncategorized",
-    "url": "https://tvsen3.aynaott.com/VamXuQH8/index.m3u8"
+    "url": "https://streams2.sofast.tv/sofastplayout/WiseM3U8_1/master.m3u8"
   },
   {
     "id": "019de785-39fd-7973-b24f-0a07344fa15f",
@@ -544,13 +544,6 @@
     "logo": "",
     "group": "Uncategorized",
     "url": "https://5c7b683162943.streamlock.net/live/ngrp:sportsone_all/playlist.m3u8"
-  },
-  {
-    "id": "019de785-39de-7743-b801-2f7bd6007fe5",
-    "name": "Goal TV",
-    "logo": "",
-    "group": "Uncategorized",
-    "url": "https://streams2.sofast.tv/sofastplayout/WiseM3U8_1/master.m3u8"
   },
   {
     "id": "019de785-39d4-7fe5-9ad1-34b1e4fb98c9",
@@ -635,6 +628,13 @@
     "logo": "",
     "group": "Uncategorized",
     "url": "https://cdn.mycloudstream.io/hls/live/broadcast/nro19k2h/index.m3u8"
+  },
+  {
+    "id": "019de785-3a32-7736-87ef-a8588bdc159f",
+    "name": "Kids TV",
+    "logo": "",
+    "group": "Uncategorized",
+    "url": "http://origin5.mediacdn.ru/live/kidstv/index.m3u8"
   },
   {
     "id": "019de785-3a1c-7a97-a58d-01d956ebcfe9",
@@ -728,6 +728,13 @@
     "url": "https://livecdn.live247stream.com/discoverpakistan/web/playlist.m3u8"
   },
   {
+    "id": "019de785-3a55-70ed-9fa1-e0459e2294dc",
+    "name": "Goldmines",
+    "logo": "",
+    "group": "Uncategorized",
+    "url": "https://tvsen3.aynaott.com/VamXuQH8/index.m3u8"
+  },
+  {
     "id": "019de785-3a47-7ef0-a5aa-b31bc6b7d02e",
     "name": "9X Tashan",
     "logo": "",
@@ -754,5 +761,12 @@
     "logo": "",
     "group": "Uncategorized",
     "url": "https://dyjmyiv3bp2ez.cloudfront.net/pub-iotv9banaen8yq/liveabr/playlist.m3u8"
+  },
+  {
+    "id": "019de785-3a38-7452-8cf2-98336ef120ff",
+    "name": "Network 10",
+    "logo": "",
+    "group": "Uncategorized",
+    "url": "https://tvsen6.aynaott.com/3Cb2WLFz/index.m3u8"
   }
 ]
