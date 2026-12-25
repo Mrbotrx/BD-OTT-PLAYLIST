@@ -147,20 +147,6 @@
     "url": "https://tvsen6.aynaott.com/golfchanAFvgsgADf/index.m3u8"
   },
   {
-    "id": "019de785-396a-7e3b-ae50-1d20c8ce2323",
-    "name": "Independent TV",
-    "logo": "",
-    "group": "Uncategorized",
-    "url": "https://tvsen6.aynaott.com/Wef2Vaevlignobggyul/index.m3u8"
-  },
-  {
-    "id": "019de785-3976-7d3f-ba88-3ab13963f65d",
-    "name": "Desh TV",
-    "logo": "",
-    "group": "Uncategorized",
-    "url": "https://tvsen6.aynaott.com/ryFkXfhmSFDfggA/index.m3u8"
-  },
-  {
     "id": "019de785-3978-7f99-9708-4a0d34e53511",
     "name": "Boishakhi TV",
     "logo": "",
@@ -259,6 +245,13 @@
     "url": "https://tvsen6.aynaott.com/cnndrhzdrhdhhbg/index.m3u8"
   },
   {
+    "id": "019de785-3b82-7f2d-a547-3c57eaa3dc10",
+    "name": "Aljazeera News",
+    "logo": "",
+    "group": "Uncategorized",
+    "url": "https://tvsen5.aynaott.com/euNaV2R5/index.m3u8"
+  },
+  {
     "id": "019de785-3b88-7be1-b385-a9648ad6a2cd",
     "name": "Bloomberg TV",
     "logo": "",
@@ -320,6 +313,20 @@
     "logo": "",
     "group": "Uncategorized",
     "url": "https://feeds.intoday.in/hltapps/api/master.m3u8"
+  },
+  {
+    "id": "019de785-3a3c-71e5-8c69-161f0f895a02",
+    "name": "Republic TV Bharat",
+    "logo": "",
+    "group": "Uncategorized",
+    "url": "https://tvsen6.aynaott.com/faGd3tuq/index.m3u8"
+  },
+  {
+    "id": "019de785-3a41-744d-9181-46d6365a8432",
+    "name": "Bharat Samachar",
+    "logo": "",
+    "group": "Uncategorized",
+    "url": "https://tvsen3.aynaott.com/m94BZDYb/index.m3u8"
   },
   {
     "id": "019de785-3bfa-71a7-92c2-a1cad28b99e5",
@@ -406,6 +413,13 @@
     "url": "https://4397879b.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWRlX0ZJRkFQbHVzR2VybWFuX0hMUw/playlist.m3u8"
   },
   {
+    "id": "019de785-393b-7285-8d1f-87bdfc695eb2",
+    "name": "Sangeet Bangla",
+    "logo": "",
+    "group": "Uncategorized",
+    "url": "https://tvsen6.aynaott.com/hT5jHczt/index.m3u8"
+  },
+  {
     "id": "019de785-3993-7ccc-8bc0-184c2c761c69",
     "name": "Thikana",
     "logo": "",
@@ -476,11 +490,25 @@
     "url": "https://tvsen6.aynaott.com/kolkatatv/index.m3u8"
   },
   {
+    "id": "019de785-3a57-7892-b06f-caf61a17d1cb",
+    "name": "Goldmines Movies",
+    "logo": "",
+    "group": "Uncategorized",
+    "url": "https://tvsen3.aynaott.com/5CGfPvGp/index.m3u8"
+  },
+  {
     "id": "019de785-3a07-7ed8-95b9-91d3fcaea7c0",
     "name": "Sports Fishing TV",
     "logo": "",
     "group": "Uncategorized",
     "url": "https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/eea68b79-bfe2-451e-a227-d637a5b9548a/manifest.m3u8"
+  },
+  {
+    "id": "019de785-399b-79d8-9d87-854339381669",
+    "name": "Khushboo",
+    "logo": "",
+    "group": "Uncategorized",
+    "url": "https://tvsen6.aynaott.com/mzwbzfZ4/index.m3u8"
   },
   {
     "id": "019de785-3bb5-776c-a07f-e00276c4629e",
@@ -644,13 +672,6 @@
     "url": "https://a-cdn.klowdtv.com/live1/oan_720p/playlist.m3u8"
   },
   {
-    "id": "019de785-3c21-7676-9739-791cdaf8bcfc",
-    "name": "CMAC TV",
-    "logo": "",
-    "group": "Uncategorized",
-    "url": "https://reflect-vod-cmac.cablecast.tv/live-11/live/stream-2/live.m3u8"
-  },
-  {
     "id": "019de785-3be2-7139-8c0c-8009bd0b8c74",
     "name": "Travel XP",
     "logo": "",
@@ -693,20 +714,6 @@
     "url": "https://livecdn.live247stream.com/discoverpakistan/web/playlist.m3u8"
   },
   {
-    "id": "019de785-3a57-7892-b06f-caf61a17d1cb",
-    "name": "Goldmines Movies",
-    "logo": "",
-    "group": "Uncategorized",
-    "url": "https://tvsen3.aynaott.com/5CGfPvGp/index.m3u8"
-  },
-  {
-    "id": "019de785-3a47-7ef0-a5aa-b31bc6b7d02e",
-    "name": "9X Tashan",
-    "logo": "",
-    "group": "Uncategorized",
-    "url": "https://tvsen6.aynaott.com/sMqhLN6n/index.m3u8"
-  },
-  {
     "id": "019de785-3be0-7c5b-ad73-e7b18ab18245",
     "name": "Travel Channel",
     "logo": "",
@@ -726,5 +733,12 @@
     "logo": "",
     "group": "Uncategorized",
     "url": "https://dyjmyiv3bp2ez.cloudfront.net/pub-iotv9banaen8yq/liveabr/playlist.m3u8"
+  },
+  {
+    "id": "019de785-3a38-7452-8cf2-98336ef120ff",
+    "name": "Network 10",
+    "logo": "",
+    "group": "Uncategorized",
+    "url": "https://tvsen6.aynaott.com/3Cb2WLFz/index.m3u8"
   }
 ]
