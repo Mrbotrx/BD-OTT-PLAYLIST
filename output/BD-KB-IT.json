@@ -49,6 +49,13 @@
     "url": "https://tvsen6.aynaott.com/dzxhhhbsdgtuiolui/index.m3u8"
   },
   {
+    "id": "019de785-3960-7cad-a051-6b707a28890b",
+    "name": "Deepto TV",
+    "logo": "",
+    "group": "Uncategorized",
+    "url": "https://tvsen5.aynaott.com/tK2BNdfsdfsdf/index.m3u8"
+  },
+  {
     "id": "019de785-3964-7509-9edd-8ad75adc1a89",
     "name": "Ekhon TV",
     "logo": "",
@@ -159,6 +166,13 @@
     "logo": "",
     "group": "Uncategorized",
     "url": "https://tvsen6.aynaott.com/AfafgAdoetRtWZM57/index.m3u8"
+  },
+  {
+    "id": "019de785-3970-7fa3-a850-d2ca0e07c1e0",
+    "name": "Channel 9",
+    "logo": "",
+    "group": "Uncategorized",
+    "url": "https://tvsen6.aynaott.com/kajlsd57jnzxyo/index.m3u8"
   },
   {
     "id": "019de785-396e-7c75-b530-cb197f010279",
@@ -315,11 +329,25 @@
     "url": "https://mediaserver.abnvideos.com/streams/abnurdu.m3u8"
   },
   {
-    "id": "019de785-3a43-72bb-8d94-e1309e246905",
-    "name": "India Today",
+    "id": "019de785-3a3c-71e5-8c69-161f0f895a02",
+    "name": "Republic TV Bharat",
     "logo": "",
     "group": "Uncategorized",
-    "url": "https://feeds.intoday.in/hltapps/api/master.m3u8"
+    "url": "https://tvsen6.aynaott.com/faGd3tuq/index.m3u8"
+  },
+  {
+    "id": "019de785-3a41-744d-9181-46d6365a8432",
+    "name": "Bharat Samachar",
+    "logo": "",
+    "group": "Uncategorized",
+    "url": "https://tvsen3.aynaott.com/m94BZDYb/index.m3u8"
+  },
+  {
+    "id": "019de785-3b59-7a32-a356-afc80c069215",
+    "name": "News 1 India",
+    "logo": "",
+    "group": "Uncategorized",
+    "url": "https://tvsen6.aynaott.com/TaVfw58T/index.m3u8"
   },
   {
     "id": "019de785-3bfa-71a7-92c2-a1cad28b99e5",
@@ -476,6 +504,13 @@
     "url": "https://tvsen6.aynaott.com/kolkatatv/index.m3u8"
   },
   {
+    "id": "019de785-3a57-7892-b06f-caf61a17d1cb",
+    "name": "Goldmines Movies",
+    "logo": "",
+    "group": "Uncategorized",
+    "url": "https://tvsen3.aynaott.com/5CGfPvGp/index.m3u8"
+  },
+  {
     "id": "019de785-3a07-7ed8-95b9-91d3fcaea7c0",
     "name": "Sports Fishing TV",
     "logo": "",
@@ -616,13 +651,6 @@
     "url": "https://3abn.bozztv.com/3abn2/Kids_live/smil:Kids_live.smil/playlist.m3u8"
   },
   {
-    "id": "019efa45-e9a4-7c81-b8bd-efdeb31d84ec",
-    "name": "TVC Arabic Kids",
-    "logo": "",
-    "group": "Uncategorized",
-    "url": "https://tvsen6.aynaott.com/TVCArabicKids/index.m3u8"
-  },
-  {
     "id": "019de785-3a49-76c5-baa6-12c71aa6e36e",
     "name": "9x Jalwa",
     "logo": "",
@@ -642,6 +670,13 @@
     "logo": "",
     "group": "Uncategorized",
     "url": "https://a-cdn.klowdtv.com/live1/oan_720p/playlist.m3u8"
+  },
+  {
+    "id": "019de785-3c21-7676-9739-791cdaf8bcfc",
+    "name": "CMAC TV",
+    "logo": "",
+    "group": "Uncategorized",
+    "url": "https://reflect-vod-cmac.cablecast.tv/live-11/live/stream-2/live.m3u8"
   },
   {
     "id": "019de785-3be2-7139-8c0c-8009bd0b8c74",
@@ -712,12 +747,5 @@
     "logo": "",
     "group": "Uncategorized",
     "url": "https://dyjmyiv3bp2ez.cloudfront.net/pub-iotv9banaen8yq/liveabr/playlist.m3u8"
-  },
-  {
-    "id": "019de785-3a38-7452-8cf2-98336ef120ff",
-    "name": "Network 10",
-    "logo": "",
-    "group": "Uncategorized",
-    "url": "https://tvsen6.aynaott.com/3Cb2WLFz/index.m3u8"
   }
 ]
