@@ -9,6 +9,7 @@ https://tvsen5.aynaott.com/tK2BNdfsdfsdf/index.m3u8
 https://tvsen6.aynaott.com/fbgZdfyjudjdjDDFHn56/index.m3u8
 https://tvsen6.aynaott.com/EWDrV5QskaARBN/index.m3u8
 https://tvsen6.aynaott.com/KGdZEdA7qzsd/index.m3u8
+https://tvsen6.aynaott.com/ebbynsyhdbxc/index.m3u8
 https://tvsen6.aynaott.com/pF66TkzxfnunGS/index.m3u8
 https://tvsen6.aynaott.com/da6WMXAks547t/index.m3u8
 https://tvsen5.aynaott.com/asdfadsfAWERve46/index.m3u8
@@ -17,8 +18,10 @@ https://tvsen5.aynaott.com/kP9vX2mZ7qL5/index.m3u8
 https://tvsen6.aynaott.com/nflftrjxjkfykjk/index.m3u8
 https://tvsen6.aynaott.com/M2W2UR49dmeKbZnmdRzN/index.m3u8
 https://tvsen6.aynaott.com/golfchavgsgADf/index.m3u8
+https://tvsen6.aynaott.com/Wef2Vaevlignobggyul/index.m3u8
 https://tvsen6.aynaott.com/ryFkXfhmSFDfggA/index.m3u8
 https://tvsen6.aynaott.com/AfafgAdoetRtWZ/index.m3u8
+https://tvsen6.aynaott.com/kajlsd57jnzxyo/index.m3u8
 https://tvsen6.aynaott.com/pKb5kxftjhdfhAf/index.m3u8
 https://tvsen6.aynaott.com/rELXJLYUFGULIKkgytni/index.m3u8
 https://tvsen6.aynaott.com/serrhsrhnhnmm5LsyD4t/index.m3u8
@@ -41,7 +44,9 @@ https://tvsen5.aynaott.com/skynews/index.m3u8
 https://tvsen6.aynaott.com/4XcqdofghBNG/index.m3u8
 https://mediaserver.abnvideos.com/streams/abnurdu.m3u8
 https://feeds.intoday.in/hltapps/api/master.m3u8
+https://tvsen6.aynaott.com/faGd3tuq/index.m3u8
 https://tvsen3.aynaott.com/m94BZDYb/index.m3u8
+https://tvsen6.aynaott.com/TaVfw58T/index.m3u8
 https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg00684-accuweather-accuweather-plex/playlist.m3u8
 https://247wlive.foxweather.com/stream/index.m3u8
 https://distro001-gb-hls1-prd.delivery.skycdp.com/easel_cdn/ngrp:weather_loop.stream_all/playlist.m3u8
@@ -53,7 +58,6 @@ https://tvsen7.aynaott.com/USA/index.m3u8
 https://d7x8z4yuq42qn.cloudfront.net/index_7.m3u8
 https://live-bangla.akamaized.net/liveabr/playlist.m3u8
 https://4397879b.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWRlX0ZJRkFQbHVzR2VybWFuX0hMUw/playlist.m3u8
-https://5dd3981940faa.streamlock.net:443/thikanatv/thikanatv/playlist.m3u8
 https://vods2.aynaott.com/hindimovies/index.m3u8
 https://tvsen6.aynaott.com/55xNrLdf/index.m3u8
 https://tvsen3.aynaott.com/7mm4pwCy/index.m3u8
@@ -88,6 +92,7 @@ https://moonbug-rokuus.amagi.tv/playlist.m3u8
 https://3abn.bozztv.com/3abn2/Kids_live/smil:Kids_live.smil/playlist.m3u8
 https://tvsen6.aynaott.com/TVCArabicKids/index.m3u8
 https://tvsen6.aynaott.com/CiPT1VTG8bVekeAZiibd/index.m3u8
+https://tvsen3.aynaott.com/P2hjvFHV/index.m3u8
 https://autentic-adventure-earth-1-eu.rakuten.wurl.tv/playlist.m3u8
 https://a-cdn.klowdtv.com/live1/oan_720p/playlist.m3u8
 https://27c980761ff9437d929e64647afe183a.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/RakutenTV-eu_TravelXP/playlist.m3u8
@@ -96,6 +101,7 @@ https://tvsen3.aynaott.com/TJcnZW3U/index.m3u8
 https://tvsen5.aynaott.com/iqrabangla/index.m3u8
 https://tvsen1.aynaott.com/bB3A5dyq/index.m3u8
 https://livecdn.live247stream.com/discoverpakistan/web/playlist.m3u8
+https://tvsen6.aynaott.com/sMqhLN6n/index.m3u8
 https://tvsen6.aynaott.com/travelxpe5hsrt6/index.m3u8
 https://server.thelegitpro.in/rongeentv/rongeentv/tracks-v1a1/mono.m3u8
 https://dyjmyiv3bp2ez.cloudfront.net/pub-iotv9banaen8yq/liveabr/playlist.m3u8
